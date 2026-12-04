@@ -1,0 +1,47 @@
+{
+  "rag_qa": {
+    "matrix_cells": 105,
+    "retained_queries": 203,
+    "retained_by_stage": {
+      "first_pass": 99,
+      "regeneration_round_1": 55,
+      "regeneration_round_2": 49
+    },
+    "first_pass_candidates": 315,
+    "first_pass_accepted": 99,
+    "lenient_cells": 43,
+    "strict_cells": 26,
+    "strict_cells_including_unscored": 26
+  },
+  "tool_use": {
+    "matrix_cells": 72,
+    "retained_queries": 150,
+    "retained_by_stage": {
+      "first_pass": 135,
+      "regeneration_pass": 15
+    },
+    "first_pass_candidates": 216,
+    "first_pass_accepted": 135,
+    "lenient_cells": 58,
+    "strict_cells": 36,
+    "strict_cells_including_unscored": 51
+  },
+  "code_generation": {
+    "matrix_cells": 120,
+    "retained_queries": 374,
+    "retained_by_stage": {
+      "first_pass": 263,
+      "regeneration_round_1": 73,
+      "regeneration_round_2": 38
+    },
+    "first_pass_candidates": 360,
+    "first_pass_accepted": 263,
+    "lenient_cells": 105,
+    "strict_cells": 100,
+    "strict_cells_including_unscored": 100
+  },
+  "total": {
+    "retained_queries": 727,
+    "first_pass_candidates": 891
+  }
+}
