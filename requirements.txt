@@ -1,0 +1,8 @@
+# Core
+numpy>=1.26
+
+# LLM access (any OpenAI-compatible endpoint; see src/llm_client.py)
+openai>=1.40
+python-dotenv>=1.0
+# Deduplication (semantic similarity)
+sentence-transformers>=2.2
