@@ -88,6 +88,7 @@ scripts/run_domain.py
 data/retained_queries.jsonl
 data/first_pass_candidates.jsonl
 data/counts.json
+data/LICENSE
 requirements.txt
 LICENSE
 ```
@@ -107,7 +108,7 @@ year = {2027}
 
 The code is released under the MIT License; see [LICENSE](LICENSE). The data in `data/` is released
 under the [Community Data License Agreement Permissive 2.0](https://cdla.dev/permissive-2-0/)
-(CDLA-Permissive-2.0), pending legal review.
+(CDLA-Permissive-2.0); see [data/LICENSE](data/LICENSE).
 
 ## Privacy
 
